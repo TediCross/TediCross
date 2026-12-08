@@ -35,7 +35,7 @@
 		"sqlite3": "6.0.1",
 		"telegraf": "4.16.3",
 		"underscore": "1.13.8",
-		"yargs": "18.2.0"
+		"yargs": "18.2.1"
 	},
 	"devDependencies": {
 		"@eslint/eslintrc": "3.3.7",
