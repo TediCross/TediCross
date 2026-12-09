@@ -24,7 +24,7 @@
 	},
 	"dependencies": {
 		"discord.js": "14.28.1",
-		"js-yaml": "5.5.1",
+		"js-yaml": "5.6.0",
 		"mime": "4.1.2",
 		"moment": "2.31.0",
 		"ogg-opus-decoder": "1.7.5",
