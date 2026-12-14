@@ -52,7 +52,7 @@
 		"eslint-config-prettier": "10.2.0",
 		"eslint-plugin-prettier": "5.5.7",
 		"nodemon": "3.1.14",
-		"prettier": "3.10.2",
+		"prettier": "3.10.3",
 		"rimraf": "6.1.5",
 		"ts-node": "10.9.2",
 		"typescript": "6.0.3"
