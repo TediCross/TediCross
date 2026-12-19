@@ -32,6 +32,9 @@ jobs:
           cache: npm
       - name: Install dependencies
         run: npm ci
+      - name: Test Telegram multipart uploads (Node 24 workaround)
+        if: startsWith(matrix.node-version, '24')
+        run: node --test tests/telegram-multipart.test.cjs
       - name: Lint
         run: npm run lint
       - name: Build

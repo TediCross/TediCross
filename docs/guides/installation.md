@@ -2,6 +2,8 @@
 
 TediCross requires **Node.js 24.22.3 (LTS), 26.13 or newer**. Create separate Telegram and Discord bot applications for each TediCross instance; a bot token should not be used by two running instances.
 
+For Discord-to-Telegram media uploads, use Node.js 24 LTS until the Node.js 26 multipart compatibility issue ([#600](https://github.com/TediCross/TediCross/issues/600)) is resolved.
+
 ## 1. Get the project
 
 Download a [release archive](https://github.com/TediCross/TediCross/releases/latest), or clone the repository if you want to run from source. In the project directory, install dependencies and compile:
