@@ -11,6 +11,13 @@
 				"npm"
 			],
 			"enabled": true
+		},
+		{
+			"description": "Keep the Docker image on Node 24 until Telegraf multipart uploads work on newer Node versions (#600)",
+			"matchManagers": ["dockerfile"],
+			"matchDatasources": ["docker"],
+			"matchPackageNames": ["node", "docker.io/library/node"],
+			"allowedVersions": "/^24([.-]|$)/"
 		}
 	],
 	"ignorePaths": []
