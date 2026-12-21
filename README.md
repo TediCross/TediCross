@@ -4,6 +4,9 @@ TediCross is a self-hosted bot that bridges Telegram chats and Discord channels.
 
 You need your own Telegram bot, Discord application, and a host running **Node.js 24.22.3 (LTS), 26.13 or newer**. There is no public TediCross bot.
 
+> [!NOTE]
+> Use Node.js 24 LTS for Discord-to-Telegram media uploads for now. Node.js 26 has a known multipart upload issue ([#600](https://github.com/TediCross/TediCross/issues/600)); the Docker build uses Node.js 24 as a temporary workaround.
+
 > [!CAUTION]
 > **TediCross 1.0.0 includes breaking changes.** The Node.js minimum, dependencies, and some configuration have changed since 0.x. Review the [configuration guide](docs/guides/configuration.md) and back up your settings and data before upgrading.
 
