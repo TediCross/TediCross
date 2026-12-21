@@ -24,11 +24,11 @@
 	},
 	"dependencies": {
 		"discord.js": "14.28.1",
-		"js-yaml": "5.6.0",
+		"js-yaml": "5.6.1",
 		"mime": "4.1.2",
 		"moment": "2.31.0",
 		"ogg-opus-decoder": "1.7.5",
-		"ramda": "0.32.0",
+		"ramda": "0.33.0",
 		"semver": "7.8.6",
 		"simple-markdown": "0.7.3",
 		"sqlite": "5.1.1",
@@ -53,7 +53,7 @@
 		"eslint-plugin-prettier": "5.5.7",
 		"nodemon": "3.1.14",
 		"prettier": "3.10.3",
-		"rimraf": "6.1.5",
+		"rimraf": "6.1.6",
 		"ts-node": "10.9.2",
 		"typescript": "6.0.3"
 	},
