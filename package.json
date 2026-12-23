@@ -23,7 +23,7 @@
 		"clean": "rimraf dist/"
 	},
 	"dependencies": {
-		"discord.js": "14.28.1",
+		"discord.js": "14.29.0",
 		"js-yaml": "5.6.1",
 		"mime": "4.1.2",
 		"moment": "2.31.0",
@@ -34,7 +34,7 @@
 		"sqlite": "5.1.1",
 		"sqlite3": "6.0.1",
 		"telegraf": "4.16.3",
-		"underscore": "1.13.8",
+		"underscore": "1.13.9",
 		"yargs": "18.2.1"
 	},
 	"devDependencies": {
@@ -45,8 +45,8 @@
 		"@types/semver": "7.8.0",
 		"@types/underscore": "1.13.0",
 		"@types/yargs": "17.0.35",
-		"@typescript-eslint/eslint-plugin": "8.76.0",
-		"@typescript-eslint/parser": "8.76.0",
+		"@typescript-eslint/eslint-plugin": "8.77.0",
+		"@typescript-eslint/parser": "8.77.0",
 		"cli-highlight": "2.1.11",
 		"eslint": "10.17.0",
 		"eslint-config-prettier": "10.2.0",
