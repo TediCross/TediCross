@@ -51,7 +51,7 @@
 		"eslint": "10.17.0",
 		"eslint-config-prettier": "10.2.0",
 		"eslint-plugin-prettier": "5.5.7",
-		"nodemon": "3.1.14",
+		"nodemon": "3.1.15",
 		"prettier": "3.10.3",
 		"rimraf": "6.1.6",
 		"ts-node": "10.9.2",
